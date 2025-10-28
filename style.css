@@ -1,0 +1,155 @@
+.heading{
+    text-decoration: underline;
+    font-weight: bolder;
+    font-size: xx-large;
+    width: 1500px;
+    height: 50px;
+    text-align: center;
+    background-color: aquamarine;
+}
+.list{
+font-size: larger;
+background-color: antiquewhite;
+width: 40%;
+padding: 10px;
+margin: auto;
+border: 1px solid black;
+margin-top: 15px;
+border-radius: 20px;
+}
+.box{
+    border: 1px solid black;
+    background-color: aquamarine;
+    width: 1500px;
+    height: 150px;
+    margin-top: 15px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.content{
+    border: 1px solid black;
+    background-color: aqua;
+    height:100px;
+    width: 400px;
+    border-radius: 30px;
+    text-align: center;
+    margin-top: 10px;
+    padding-top: 20px;
+}
+.heading2{
+    text-decoration: underline;
+    font-weight: bolder;
+    font-size: xx-large;
+    width: 1500px;
+    height: 50px;
+    text-align: center;
+    background-color: aquamarine;
+    background-image: linear-gradient(red, rgb(137, 255, 137));
+    border-radius: 10px;
+}
+.box2{
+    border: 1px solid black;
+    background-color: aquamarine;
+    width: 1500px;
+    height: 160px;
+    margin-top: 15px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.content2{
+    border: 1px solid brown;
+    background-color: yellow;
+    color: brown;
+    margin-top: 20px;
+    border-radius: 20px;
+    text-decoration: underline;
+    height: 120px;
+    width: 200px;
+    text-align: center;
+}
+
+.container {
+    width: 95%;
+    margin: 20px auto;
+    border: 2px solid black;
+}
+
+.header {
+    background-color: brown;
+    text-align: center;
+    padding: 15px;
+}
+
+.header h1 {
+    color: white;
+    font-size: 24px;
+}
+
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.box {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+    padding: 30px 10px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.green {
+    background-color: lightgreen;
+    color: white;
+}
+
+.blue {
+    background-color: skyblue;
+    color: white;
+}
+
+.darkblue {
+    background-color: blue;
+    color: white;
+}
+
+.sidebar {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    min-width: 150px;
+}
+
+.sidebar ol {
+    list-style: decimal;
+    padding-left: 20px;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: underline;
+}
+
+.orange {
+    background-color: orange;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.footer {
+    background-color: aquamarine;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    font-size: 22px;
+}
